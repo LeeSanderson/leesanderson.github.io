@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+        http-equiv="Content-Security-Policy"
+          content="script-src 'self' 'unsafe-inline' https://www.sixsideddice.com https://cdn.jsdelivr.net https://kit.fontawesome.com https://code.jquery.com https://www.googletagmanager.com;" />
+
+    <link href="/favicon.ico" rel="icon" type="image/x-icon">
+    <title>Agile, Craftsmanship, and AI - SixSidedDice.com - Blog</title>
+    <link rel="stylesheet" href="https://www.sixsideddice.com/css//bootstrapdarkly.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.25.0/themes/prism-okaidia.css" integrity="sha256-nwDipdLn93O1CZGoRDor0i4CLmDQb+mdg/yaYMUCuLM=" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://www.sixsideddice.com/css/site.css">
+    <link rel="stylesheet" href="/Blog/site.css">
+    <script src="https://kit.fontawesome.com/d22effaf67.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://www.sixsideddice.com/js/header.js"></script>
+    <script type="module" src="https://www.sixsideddice.com/js/footer.js"></script>
+    
+    
+    <!-- Meta -->
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Agile improved how work was organised but could lead to codebases that were messy, buggy and slow to change, because the technical disciplines were left behind. Software Craftsmanship named the cure by putting engineering standards back at the centre. AI is producing a second hangover, and it has two causes. One is old: many organisations never fixed the delivery constraints DORA has measured for a decade, so the extra output cannot get out. The other is new: when an agent writes the code, the practices that kept a codebase healthy lose the author they depended on. The first cause needs the old cure. The second needs the craftsmanship manifesto extended for agentic workflows.">
+    <meta name="author" content="Lee Sanderson">
+    <meta name="copyright" content="Lee Sanderson">
+    <meta name="keywords" content="AgileTechnicalPractices AgenticCraftsmanship AI XP Thoughts">
+    <link rel="me" type="text/html" href="https://twitter.com/SixSidedDev">
+    <link rel="me" type="text/html" href="https://github.com/LeeSanderson">
+    <link rel="me" type="text/html" href="https://www.linkedin.com/in/lee-sanderson">
+    <link rel="canonical" href="https://www.sixsideddice.com/Blog/AgenticCraftsmanship/AgileCraftsmanshipAndAI.html">
+    <!-- Twitter card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@SixSidedDev">
+    <meta name="twitter:creator" content="@SixSidedDev">
+    <meta name="twitter:title" content="Agile, Craftsmanship, and AI">
+    <meta name="twitter:description" content="Agile improved how work was organised but could lead to codebases that were messy, buggy and slow to change, because the technical disciplines were left behind. Software Craftsmanship named the cure by putting engineering standards back at the centre. AI is producing a second hangover, and it has two causes. One is old: many organisations never fixed the delivery constraints DORA has measured for a decade, so the extra output cannot get out. The other is new: when an agent writes the code, the practices that kept a codebase healthy lose the author they depended on. The first cause needs the old cure. The second needs the craftsmanship manifesto extended for agentic workflows.">
+    <meta name="twitter:image" content="https://www.sixsideddice.com/Blog/AgenticCraftsmanship/AgileCraftsmanshipAndAI.png">
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta name="title" property="og:title" content="Agile, Craftsmanship, and AI">
+    <meta name="description" property="og:description" content="Agile improved how work was organised but could lead to codebases that were messy, buggy and slow to change, because the technical disciplines were left behind. Software Craftsmanship named the cure by putting engineering standards back at the centre. AI is producing a second hangover, and it has two causes. One is old: many organisations never fixed the delivery constraints DORA has measured for a decade, so the extra output cannot get out. The other is new: when an agent writes the code, the practices that kept a codebase healthy lose the author they depended on. The first cause needs the old cure. The second needs the craftsmanship manifesto extended for agentic workflows.">
+    <meta name="image" property="og:image" content="https://www.sixsideddice.com/Blog/AgenticCraftsmanship/AgileCraftsmanshipAndAI.png">
+    <meta property="og:url" content="https://www.sixsideddice.com/Blog/AgenticCraftsmanship/AgileCraftsmanshipAndAI.html">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7PG42VD9X0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-7PG42VD9X0');
+    </script>
+    <!-- End Google Tag Manager -->
+</head>
+<body>
+    <six-sided-header></six-sided-header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            
+<div class="article-header">
+    <span class="article-date">Dec 12, 2026</span>
+    
+    <span class="article-tags">
+        <span class="badge badge-info">AgileTechnicalPractices</span>
+        <span class="badge badge-info">AgenticCraftsmanship</span>
+        <span class="badge badge-info">AI</span>
+        <span class="badge badge-info">XP</span>
+        <span class="badge badge-info">Thoughts</span>
+    </span>
+</div>
+<div data-pagefind-body>
+    <h1 id="agile-craftsmanship-and-ai" class="sr-only" data-hero-heading="true">Agile, Craftsmanship, and AI</h1>
+<img class="hero-image" src="AgileCraftsmanshipAndAI.png" alt="Agile, Craftsmanship, and AI"/>
+<p>On 29 January 2009 Martin Fowler published <a href="https://martinfowler.com/bliki/FlaccidScrum.html" target="_blank"><em>Flaccid Scrum</em></a>, describing a pattern he had watched play out again and again. A team adopts Scrum, delivers quickly for a while, and then finds that &quot;after a while progress is slow because the code base is a mess&quot;.</p>
+<p>Codurance founder Sandro Mancuso later gave this effect another name: <a href="https://www.codurance.com/publications/videos/2012-06-13-curing-agile-hangover-with-craftsmanship" target="_blank">the Agile hangover</a>. It is the realisation that adopting Agile processes such as Scrum, stand-ups and user stories improves project management and tracking, yet often leaves codebases messy, buggy and slow to change, because the technical engineering disciplines were ignored. Software Craftsmanship was the cure. It put the focus back on engineering standards and technical excellence.</p>
+<p>In this article I'll talk about why I think we are in a second hangover caused by the shift to Agentic Software Development. Here is my definition, written deliberately as a mirror of Sandro's description of the Agile hangover:</p>
+<blockquote class="blockquote">
+<p>The <strong>agentic hangover</strong> is the realisation that adopting AI coding tools and agentic workflows makes developers feel faster and produces more code, yet often fails to deliver any measurable gain for the organisation, because the delivery disciplines that would let that output reach production were never in place, and because the practices that kept codebases healthy depended on a human author.</p>
+</blockquote>
+<p>The symptom is the gap between the promise and the result. The x10 and x100 claims were never realistic for enterprise organisations, but many have not seen x2 or x3 either. I think there are two reasons.</p>
+<p>The first is old. There is already strong evidence support the fact that <strong>engineering maturity</strong> correlates strongly with delivery performance and that this is amplified by AI adoption. Teams with test-driven development, test automation, trunk-based development and continuous delivery can absorb the extra output AI generates. Teams whose delivery runs through manual testing, flaky deployments, slow builds and release by committee hit those bottlenecks harder, because AI pours more work into them. Most of those capabilities were described long before AI arrived, and many organisations still lack them. In that sense this hangover is partly the first one, never fully paid off, and that part has the same cure: put the focus back on engineering standards.</p>
+<p>The second is new. Many of the craft practices assumed that the person holding the standards was also the person writing the code. Once an agent is the author that is no longer true, and even a mature team's codebase starts to erode. So engineering maturity is the foundation, and an organisation without it will not get far with agents whatever else it does. But it is not the whole fix.</p>
+<p>I describe the fix to the second part as <strong>Agentic Craftsmanship</strong>. It keeps the craft values and the engineering maturity underneath them, and extends them for a world where an agent is the author. Some of what the author used to carry in their head moves into the system the work runs through: checks that run on every change, tests chosen before the agent starts, and changes small enough for a reviewer to follow. The rest stays with people: the judgement to know when an agent has got it wrong, and the job of questioning the brief before an agent builds anything.</p>
+<p>I set out why handing authorship to an agent makes this necessary in <a href="Argument.html">An Argument For Agentic Craftsmanship</a>. This article is about the precedent: what the Agile hangover, and the craftsmanship movement that answered it, can tell us about the new agentic hangover.</p>
+<p>Before we get much further, I should declare an interest. I consider myself a craftsperson. Most of my convictions about how software should be built came out of the craftsmanship movement. So I am not a neutral observer of this history but I am interested in whether it is repeating itself.</p>
+<h2 id="the-agile-hangover">The Agile Hangover</h2>
+<p>The <a href="https://agilemanifesto.org/" target="_blank">2001 manifesto</a> was a reaction to plan-driven development, and it was a much-needed one. Under waterfall, requirements were fixed up front, signed off, and handed down a line of phases. Months or years could pass before anybody saw working software, and by then the business had moved on. Change was treated as a failure of planning rather than a fact of life, and the first real test of whether the team had built the right thing often came at the very end, when it was most expensive to fix.</p>
+<p>The manifesto turned that around. Its principles ask teams to deliver working software frequently, &quot;from a couple of weeks to a couple of months&quot;, to welcome changing requirements &quot;even late in development&quot;, and to have business people and developers work together daily. Working software over comprehensive documentation. Responding to change over following a plan. Customers saw progress early, could steer it, and could stop paying for the wrong thing before it was finished. Agile put a feedback loop around the whole project, and for many organisations that was transformative.</p>
+<p>The subject of Agile, though, was how work should be organised. It says very little about how the software itself should be made.</p>
+<p>That silence was not an oversight. The technical practices already existed. <a href="https://www.amazon.co.uk/Extreme-Programming-Explained-Embrace-Change/dp/0321278658" target="_blank">Kent Beck</a> had set them out two years earlier in <strong>Extreme Programming</strong>, and he signed the manifesto at Snowbird. Test-first, refactoring, pairing, continuous integration, collective ownership and simple design were all in print, from a signatory. The assumption, I think, was that teams would take both halves.</p>
+<p>Most organisations took the process and left the technical practices behind, and that is a large part of why so many teams adopting Agile struggled to sustain the benefits it promised.</p>
+<p>The two halves of XP are not equally easy to adopt. Rearranging the calendar is cheap. You can run a stand-up badly on your first morning and still have run one. Test-driven development is the opposite. It can take months to get good at, it makes a competent developer visibly slower while they learn, and the people best placed to teach it are the ones under the most delivery pressure. The same is true of refactoring under load, of pairing well rather than just sitting together, and of keeping a design simple when under the pressure of a deadline.</p>
+<p>Fowler named the result in <a href="https://martinfowler.com/bliki/FlaccidScrum.html" target="_blank"><em>Flaccid Scrum</em></a>:</p>
+<blockquote class="blockquote">
+<p>&quot;Scrum is process that's centred on project management techniques and deliberately omits any technical practices.&quot;</p>
+</blockquote>
+<p>This is not a story about Scrum being bad or anybody acting in bad faith. It is what happens when a way of working can be adopted at the level of the process without being adopted at the level of the code. The hangover is what that costs.</p>
+<h2 id="the-craftsmanship-cure">The Craftsmanship Cure</h2>
+<p>The <a href="https://manifesto.softwarecraftsmanship.org/" target="_blank">Manifesto for Software Craftsmanship</a> came out of a meeting in Libertyville, Illinois in December 2008. It is structured as an argument. Each clause accepts an Agile value and says it is not sufficient on its own:</p>
+<blockquote class="blockquote">
+<p>Not only working software, but also well-crafted software.
+Not only responding to change, but also steadily adding value.
+Not only individuals and interactions, but also a community of professionals.
+Not only customer collaboration, but also productive partnerships.</p>
+</blockquote>
+<p>It closes by calling the items on the right &quot;indispensable&quot;, a much stronger word than the Agile manifesto's &quot;while there is value in the items on the right&quot;. Craftsmanship was not expressing a preference. It was stating a dependency.</p>
+<p>The second clause carries the weight. <em>Responding to change</em> is what a process permits you to do. <em>Steadily adding value</em> is whether you are actually able to. A team with a two-week sprint and a tangled codebase has a permission that it cannot execute. Craftsmanship was never an alternative to Agile. It was the observation that Agile's goals depend on technical discipline.</p>
+<h3 id="did-it-work">Did it work?</h3>
+<p>For a long time we believed it did, but could not show it. Fowler's <a href="https://martinfowler.com/bliki/DesignStaminaHypothesis.html" target="_blank">design stamina hypothesis</a> says a team that skips design is faster at first, a team that invests in design holds its pace, and eventually the curves cross. He called it a hypothesis because &quot;there is no objective proof that this phenomenon actually occurs&quot;.</p>
+<p>The proof came from the DevOps movement rather than the craftsmanship one. From 2014, Nicole Forsgren, Jez Humble and Gene Kim ran the annual State of DevOps survey, a research programme that became known as <a href="https://dora.dev/" target="_blank">DORA</a> (DevOps Research and Assessment). It measured delivery performance with four metrics: how often a team deploys, how long a change takes to reach production, how often a change fails, and how quickly the team recovers. Then it asked which practices predicted doing well on them.</p>
+<p>In 2018 they published the answer in <a href="https://itrevolution.com/product/accelerate/" target="_blank"><em>Accelerate</em></a>, drawing on the first four years of that data. Technical practices such as test automation, continuous integration, trunk-based development and loosely coupled architecture strongly predicted delivery performance. High performers also did better on speed <em>and</em> stability, with no trade-off between the two. That is the design stamina curve, stated as a measurement rather than a hope.</p>
+<p>It is not a perfect vindication. The data is self-reported, and the research has its critics. It also validates the technical practices broadly rather than craftsmanship as such: test-driven development, for example, is not one of DORA's capabilities (although the <a href="https://dora.dev/capabilities/test-automation/" target="_blank">DORA Test automation capability</a> strongly advises using TDD). But it is the strongest evidence we have that the technical half of the cure did what it claimed.</p>
+<p>What it did not do was get everyone to take the cure. Google acquired DORA at the end of 2018 and has published the report every year since, and year after year it has kept finding organisations without the capabilities <em>Accelerate</em> described. Flaccid Scrum never went away. More recently DORA has turned to the effect of AI on delivery, which is why it will come up again in the next section.</p>
+<h2 id="the-agentic-hangover">The Agentic Hangover</h2>
+<p>Now look at the past two years with the history of Agile and Craftsmanship in mind.</p>
+<p><strong>Agentic Software Development</strong> has given us a new way of organising work. Write a specification. Break it into a plan. Hand the plan to an agent, or to several agents with roles and instructions. Review what comes back and merge it. Frameworks such as <a href="https://github.com/bmad-code-org/BMAD-METHOD" target="_blank">BMAD</a> and its peers formalise this into phases, roles and artefacts, and they are useful. They are also, and I mean this descriptively, the Scrum of this era. They can be adopted without changing anything about how the organisation tests, integrates or releases software.</p>
+<h3 id="the-gains-that-do-not-arrive-for-most">The gains that do not arrive (for most)</h3>
+<p>The promise has not been modest. In July 2025, Surge CEO Edwin Chen <a href="https://finance.yahoo.com/news/10x-engineer-old-news-surges-131630443.html" target="_blank">told the 20VC podcast</a> that the 10x engineer was old news: &quot;Add in all the AI efficiencies that you get. You just multiply all those things out and you get to 100.&quot; Some teams now report numbers that make that sound plausible. Lauren Tan, who works on Grok Bot, <a href="https://www.youtube.com/watch?v=wyM8cSv85hk" target="_blank">described</a> a team that merged around 11,000 pull requests in a single month, with roughly 0.5% of them reverted.</p>
+<p>Read past the headline, though, and her account supports this article rather than the hype. Fewer than 20% of those pull requests were new features. And the volume is possible because of the engineering around the agents, not in spite of its absence. The codebase bans whole categories of API and enforces it with lint rules. &quot;Every time we correct our agents,&quot; she says, &quot;it turns into one of these deterministic checks.&quot; By her own account, verification uses around 70% of her daily tokens. Her warning is the one worth remembering: &quot;If your inner coding loop produces slop, then automating that loop just produces more slop.&quot; These are self-reported figures from one unusually well-equipped team. The headline travels. The checks behind it do not.</p>
+<p>For most organisations, measured across the whole system, the picture is different. A Microsoft randomised trial by <a href="https://arxiv.org/html/2410.18334v1" target="_blank">Butler and colleagues</a> found developers rated the tools as more useful and enjoyable, with no significant change in code changes, pull requests or development time. Faros AI's 2026 report, <a href="https://www.faros.ai/blog/ai-acceleration-whiplash-takeaways" target="_blank"><em>The Acceleration Whiplash</em></a>, found completed tasks up by about a third while deployments per week fell by 11%. More code is being written. It is not getting out.</p>
+<h3 id="the-bottleneck-was-never-the-typing">The bottleneck was never the typing</h3>
+<p>Agile failed to deliver because, without the technical practices, teams built systems that were slow and difficult to change. AI is failing to live up to the hype for a closely related reason. Most organisations have not fixed the technical constraints on delivering value quickly, and those constraints are not new.</p>
+<p>They are the capabilities DORA has been measuring for over a decade. Its <a href="https://dora.dev/capabilities/" target="_blank">capability catalogue</a> reads like a list of what a delivery pipeline needs: test automation, continuous integration, trunk-based development, deployment automation, working in small batches, loosely coupled architecture. The research has consistently found that these predict how quickly and reliably an organisation delivers. They are, in large part, the technical half of the first cure, and many organisations still have not adopted them.</p>
+<p>An organisation that relies on manual regression testing, slow builds, unreliable deployments and release by committee was not delivering quickly before AI arrived. Writing code was never its constraint. Give its developers a tool that produces code faster and the extra work queues in front of the same bottlenecks. Batches get larger because releases are rare, and larger batches take longer to review, fail more often and are harder to roll back. An organisation that already has those capabilities in place can absorb the extra output, because each change is small, verified in minutes and released without ceremony.</p>
+<p>DORA's own <a href="https://dora.dev/dora-report-2025/" target="_blank">2025 report</a> says the same thing in its own terms: AI is an <em>amplifier</em> of whatever is already there, good or bad.</p>
+<p>Not everyone agrees. The Faros report I quoted above, built on telemetry from 22,000 developers, rejects the amplifier idea directly. It found quality falling as AI adoption rose, and says maturity made no difference: &quot;organizations with strong pre-AI engineering practices see the same quality degradation as those without&quot;. That claim is weaker than it looks. Faros never defines or measures what strong engineering practices are, and it compares each organisation against its own past, not mature organisations against immature ones.</p>
+<p>Both findings can be true. Maturity decides where you land, but it does not stop AI adding strain.</p>
+<p>Everything so far describes the old cause, and it has the same shape as the first hangover. Agile without the technical practices produced systems that were slow to change. AI without the delivery capabilities produces work that cannot get out. The cure for that is one we already have.</p>
+<p>But there is a second cause, and it is new. It is the one that explains why maturity is not enough on its own. Until now, the person writing the code was also the person keeping it healthy. When an agent writes the code, that is no longer true, and the effects show up more slowly than a delivery bottleneck does. Dex Horthy, who built a dark software factory and ran it, found in <a href="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md" target="_blank"><em>Why Software Factories Fail</em></a> that agent-built codebases &quot;start to struggle after maybe three to six months&quot;. That is the design stamina curve, compressed from years into a couple of quarters, and it affects mature teams too. A fast pipeline delivers an eroding codebase just as efficiently as a healthy one.</p>
+<h2 id="what-maturity-does-not-cover">What Maturity Does Not Cover</h2>
+<p>So what does maturity cover, and what does it miss? If maturity decides who benefits, the obvious response is the one we have given since 2009: do the technical practices. That is still where any organisation should start. Continuous integration, test automation, trunk-based development and continuous delivery matter more now than they did, because they are the route every change an agent makes has to take to production, and a slow or unreliable route is where the gains disappear.</p>
+<p>But a mature pipeline was built around code written by people, and some of what made it work quietly relied on that. If part of what made mature teams mature depended on the author, you would expect mature teams adopting agents to feel the strain too.</p>
+<p>That is the Faros finding from earlier: quality falling as AI adoption rose, with bugs per developer up 54%, even in organisations with strong engineering practices. Its claim that maturity makes <em>no difference</em> goes further than its data can show. But the direction of the finding is exactly what you would expect if some of the old practices depended on the person writing the code.</p>
+<p>Several of the old practices did exactly that. The practices that keep a codebase healthy, as opposed to the ones that get changes to production, only work because the person writing the code is the one doing them.</p>
+<ul>
+<li><strong>Test-driven development</strong> tells you in seconds whether what you wrote does what you meant, and tells you at design time whether the interface makes sense.</li>
+<li><strong>Refactoring</strong> is a response to friction, which a developer feels in minutes while working in the code.</li>
+<li><strong>Pairing</strong> checks continuously that a second person can follow the design while it is still cheap to change.</li>
+<li><strong>Simple design</strong> keeps all the other loops fast.</li>
+</ul>
+<p>They are <strong>feedback mechanisms</strong>, and every one of them runs through the person writing the code. Writing a module is how you build a mental model of it, and that model is what every later judgement depends on. Until recently there was no way to produce the code without producing the understanding, so nobody had to say this explicitly.</p>
+<pre class="mermaid">flowchart TD
+    subgraph A["The author is a developer"]
+        DEV[Developer writes the code] --> UND[Mental model of the system]
+        UND --> JUD[Judgement: is this good enough?]
+        JUD --> DEV
+    end
+    subgraph B["The author is an agent"]
+        AG[Agent writes the code] --> OUT[Change arrives for review]
+        OUT --> REV[Reviewer reads the diff]
+        REV -. mental model never built .-> AG
+    end
+    classDef ok fill:#d7ecd9,stroke:#2f7d36,color:#11331a
+    classDef broken fill:#f6d9d9,stroke:#a33,color:#3a1111
+    class DEV,UND,JUD ok
+    class AG,OUT,REV broken
+</pre>
+<p>When the agent is the author, the damage to those practices is uneven, which is why <em>do TDD harder</em> is not enough.</p>
+<ul>
+<li><strong>Test-first</strong> lost its design pressure. The same agent writing the test and the code can write whatever test fits the code it was going to produce anyway.</li>
+<li><strong>Refactoring</strong> lost its trigger. Nobody is in the code to feel the friction.</li>
+<li><strong>Pairing</strong> lost its premise. An agent does not need a navigator and will not slow down to be understood.</li>
+<li><strong>Review</strong> kept its trigger and ran out of capacity. The volume went up and human reading time did not.</li>
+</ul>
+<p>In my  <a href="Argument.html">previous article</a> I described this as three losses: ownership, understanding and pushback. The short version is that the craft practices assumed an author who would live with the code, who understood it, and who would push back on a thin specification. The agent does none of these. The goal of every practice still need to hold but, for several of them, the mechanism that delivered it has gone.</p>
+<p>There is an older law behind this. <a href="https://en.wikipedia.org/wiki/Lehman%27s_laws_of_software_evolution" target="_blank">Lehman's second law of software evolution</a> (aka the law of <strong>Software Entropy</strong>), from the mid seventies, says that:</p>
+<blockquote class="blockquote">
+<p>As a program is evolved its complexity increases unless work is done to maintain or reduce it</p>
+</blockquote>
+<p>The craft practices were that work. The conditional clause is the whole law, and for fifty years it was satisfied by somebody who knew they would be back in that code on Monday.</p>
+<p>With agents writing the code, the evidence suggests the work Lehman described is not being done. Three findings support this claim:</p>
+<p>First, less refactoring work is happening. <a href="https://www.gitclear.com/the_ai_code_quality_maintainability_gap" target="_blank">GitClear's analysis of 623 million changes</a> found refactored lines falling from 21% of changes in 2022 to 3.8%, while the volume of change rose sharply. More code is being added, and less of it is being tidied.</p>
+<p>Second, the agents cannot yet do that work for us. <a href="https://arxiv.org/abs/2603.03823" target="_blank">SWE-CI</a> scores agents on keeping a codebase healthy across repository histories averaging 233 days, and finds that current models &quot;still struggle when tasked with sustaining code quality over extended evolution&quot;.</p>
+<p>Third, the usual safety net will not warn you. In <a href="https://arxiv.org/abs/2601.02200" target="_blank">Borg and Tornhill's refactoring study</a>, Sonnet was asked to improve already-healthy Python. In a quarter of the cases where the tests still passed, it left the code with more code smells than it started with. That is not a criticism of tests. A green build means the behaviour somebody thought to check still works. It says nothing about the state of the code.</p>
+<p>So the decay Lehman predicted is happening, the agents doing the work cannot yet hold it back, and the tests will not tell you. That is the gap the second cure has to fill.</p>
+<h2 id="the-second-cure">The Second Cure</h2>
+<p>The first cure put engineering standards back into the hands of the person typing. The second still needs those people and their judgement, but it cannot rely on them being at the keyboard, so more of the standards have to live in the way the work is done. This is where Agentic Craftsmanship does its work.</p>
+<p>The 2009 Software Craftsmanship manifesto did not replace the Agile one. It kept every Agile value and said what else was needed. I think the right move now is the same one, a layer further up: keep the craftsmanship manifesto as it is, and extend each clause for a world where agents write much of the code. I offer this as my own reading rather than anybody's manifesto:</p>
+<blockquote class="blockquote">
+<p>Not only working software, but also well-crafted software, built with well-crafted agentic workflows.</p>
+<p>Not only responding to change, but also steadily adding value at the pace agents make possible, with the quality to sustain it.</p>
+<p>Not only individuals and interactions, but also a community of professionals who pass on the craft, and the judgement to know when an agent has got it wrong.</p>
+<p>Not only customer collaboration, but also productive partnerships, where someone still questions the brief before an agent builds it.</p>
+<p>That is, in pursuit of the items on the left we have found the items on the right to be indispensable.</p>
+</blockquote>
+<h3 id="well-crafted-agentic-workflows">Well-crafted agentic workflows</h3>
+<p>By agentic workflow I mean everything a team builds around its agents: the skills and instructions they work from, the checks every change has to pass, and the pipeline that carries it to production. It might be a software factory, or something much lighter. Either way, the team owns it, and it can be well or badly made or non-existent.</p>
+<p>A well-crafted workflow has checks that fail on every change, so that work which degrades the codebase is never merged. The author used to supply that discipline by having to live with the code. The agent does not, so the workflow has to. Tests alone are not enough: in Borg and Tornhill's study the build stayed green while the code got worse. The checks have to cover the state of the code as well as its behaviour, with static analysis and structural rules alongside the tests. A well-crafted workflow also has the agent work in small changes in a deliberate order, with a hard line between changes that alter behaviour and changes that only rearrange code. That rebuilds understanding by changing how the agent works, instead of asking reviewers to read harder.</p>
+<p>Those checks need something to attach to: a seam where behaviour can be observed, a type that can be wrong, a module boundary a tool can police, a test suite fast enough to run on every change. Badly structured code offers none of those. Well-made software is better context for an agent because it is easier to <em>verify</em>, which is a much narrower claim than &quot;clean code is good&quot;, and much harder to argue with. That is why the clause asks for well-crafted software <em>and</em> well-crafted workflows. Neither works without the other.</p>
+<h3 id="at-the-pace-agents-make-possible">At the pace agents make possible</h3>
+<p>&quot;Steadily&quot; was 2009's word for not letting the codebase slow you down. Agents raise the pace, and quality is what sustains it. In practice that starts with the foundation from earlier in this article: fast automated tests, trunk-based development and continuous delivery. Without them, a well-crafted workflow is optimising a stage that was never the constraint. DORA's 2025 data points the same way: working in small batches amplified AI's positive effect on product performance, at the cost of some of the feeling of individual speed.</p>
+<h3 id="passing-on-the-craft">Passing on the craft</h3>
+<p>The manifesto never says what &quot;a community of professionals&quot; means, but its preamble does. Signatories are &quot;raising the bar of professional software development by practicing it and helping others learn the craft&quot;. That matters more now, not less. The judgement to review agent output, to see that a design is drifting or that a test proves nothing, comes from having done the work. If agents write most of the code, that experience no longer builds up by accident, so teams have to build it on purpose. Some of the old practices do this well. Katas and code retreats are deliberate practice with no agent in the room. Writing the acceptance tests by hand before the agent starts keeps people working where the design decisions are made. Reviewing agent work in small, ordered steps lets a reviewer build a mental model one change at a time, instead of meeting a finished diff. Without something like this, the people reviewing the work will be no better placed than the agents producing it.</p>
+<h3 id="questioning-the-brief">Questioning the brief</h3>
+<p>Productive partnership, as <a href="https://www.infoq.com/articles/mancuso-software-craftsman" target="_blank">Sandro Mancuso describes it</a>, means offering ideas, alternatives and solutions. Keeping your head down and doing only what you are told is not partnership. An agent does exactly what it is told, and fills the gaps quietly. Laban and colleagues measured this in <a href="https://arxiv.org/abs/2505.06120" target="_blank"><em>LLMs Get Lost in Multi-Turn Conversation</em></a>: models &quot;often make assumptions in early turns and prematurely attempt to generate final solutions, on which they overly rely&quot;. So the partner's job falls entirely to people, and it has to happen before the agent starts: expectations pinned as examples or tests the agent is not allowed to edit, and a rule that it stops and asks when they turn out to be wrong. Pushback cannot be recovered from the agent, but its absence can be made safe.</p>
+<h3 id="building-the-community-again">Building the community again</h3>
+<p>The rest of the first cure has to be repeated too. Craftsmanship did not succeed because its practices were right. It succeeded because it made the expensive half of XP something you could join, practise, be taught and take pride in. The second cure needs the same machinery: shared agentic workflows alongside shared katas, communities comparing what actually holds up in production, and people who can teach a team to judge work it did not write.</p>
+<h2 id="objections">Objections</h2>
+<p><strong>&quot;Isn't this just continuous delivery with a craftsmanship label?&quot;</strong> For the old cause, largely yes, and I would rather say so than dress it up. The delivery capabilities are not new, and neither is the fix. The new cause is what continuous delivery does not address. A pipeline carries an eroding codebase to production as efficiently as a healthy one. Lehman's law, GitClear's refactoring figures and SWE-CI are about the state of the code, not the speed of delivery, and that is the part that needs the craft extended.</p>
+<p><strong>&quot;The models will get good enough that code quality stops mattering.&quot;</strong> Better models make each change better. They do not remove the need to know whether a change is right, and they increase the number of changes. Faros found bugs per pull request up 28.7% but bugs per developer up 54%, because more changes multiplied a worse rate per change. And a better model does nothing for a slow build or a release board that meets once a week. SWE-CI suggests the models are not there yet either: they still struggle to sustain code quality over a long history. Better authors make verification and delivery more valuable, not less.</p>
+<p><strong>&quot;The agentic frameworks already include tests.&quot;</strong> They do, and that is the strongest objection to calling them this era's Scrum. There are two answers. The first is that tests inside an agent's workflow leave the organisation's delivery pipeline exactly as it was, so the old cause is untouched. The second is that a test the agent writes against its own plan, inside the same session, is not feedback. It checks that the code matches the agent's understanding, not that the agent's understanding matches what was wanted. The test has to be chosen by somebody else, before the code exists, and protected from edits.</p>
+<p><strong>&quot;Just regenerate the code when it gets messy.&quot;</strong> That might work for code nobody depends on but would be expensive. And code that matters has callers, data and history, and regenerating it means re-verifying it from scratch. That is the expensive half again, at a higher price.</p>
+<h2 id="summary">Summary</h2>
+<p>The Agile hangover came from adopting the cheap half of XP and leaving the expensive half behind. Process was easy to buy and engineering discipline was not, so codebases decayed while the ceremonies kept running. Software Craftsmanship named the cure by putting the focus back on engineering standards, and built the community and teaching that let those standards spread. <em>Accelerate</em> later showed that the technical practices work. Many organisations still never took them.</p>
+<p>AI has produced a second hangover with two causes. The old one is that unpaid debt: without fast tests, trunk-based development and continuous delivery, the extra output queues in front of the same bottlenecks as before. That part has an old cure, and it is the foundation for everything else. The new cause is that agents now write the code. The practices that kept a codebase healthy assumed an author who would live with the code, understand it and push back on a thin brief, and an agent does none of those things. Even a mature team's codebase erodes.</p>
+<p>That is why I think the craftsmanship manifesto needs extending rather than replacing: well-crafted software built with well-crafted agentic workflows, value added at the pace agents make possible with the quality to sustain it, professionals who pass on the judgement to know when an agent has got it wrong, and partnerships where someone still questions the brief before an agent builds it.</p>
+<p>Of course this is my view based on my experience, and yours may be different. I am particularly interested in hearing from anyone who thinks engineering maturity on its own is enough, because that would make this a much smaller problem than I believe it to be. If you have a view worth sharing, please get in touch and we can continue the conversation.</p>
+<p>A familiar hangover with a new cause. The cure starts where it did last time, but it cannot stop there.</p>
+
+</div>
+
+        </main>
+    </div>
+
+    <six-sided-footer></six-sided-footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js" integrity="sha384-+YQ4JLhjyBLPDQt//I+STsc9iw4uQqACwlvpslubQzn4u2UU2UFM80nGisd026JF" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/components/prism-core.min.js" integrity="sha256-2N+3bVl+vOCJyZ9ZbH9Eb99XKT/53oT5V8eRbB8bFcA=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/autoloader/prism-autoloader.min.js" integrity="sha256-33Qw0lN3qo7tLZL4c7vDLCapRUs+gNtQRaVIOHk4Ors=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@8.11.0/dist/mermaid.min.js"></script>
+    <script type="module" src="/subscribe/widget.js"></script>
+    <script>
+        $(function() {
+            mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+        });
+    </script>
+</body>
+</html>

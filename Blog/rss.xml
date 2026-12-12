@@ -12,11 +12,19 @@
       <title>Lee Sanderson</title>
       <url>https://www.sixsideddice.com/blog</url>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 10:16:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:20:03 +0000</lastBuildDate>
     <link>https://www.sixsideddice.com/blog</link>
     <managingEditor>lee@sixsideddice.com (Lee Sanderson)</managingEditor>
     <title>SixSidedDice Blog</title>
     <webMaster>lee@sixsideddice.com (Lee Sanderson)</webMaster>
+    <item>
+      <author>lee@sixsideddice.com</author>
+      <description>Agile improved how work was organised but could lead to codebases that were messy, buggy and slow to change, because the technical disciplines were left behind. Software Craftsmanship named the cure by putting engineering standards back at the centre. AI is producing a second hangover, and it has two causes. One is old: many organisations never fixed the delivery constraints DORA has measured for a decade, so the extra output cannot get out. The other is new: when an agent writes the code, the practices that kept a codebase healthy lose the author they depended on. The first cause needs the old cure. The second needs the craftsmanship manifesto extended for agentic workflows.</description>
+      <guid isPermaLink="true">https://www.sixsideddice.com/Blog/AgenticCraftsmanship/AgileCraftsmanshipAndAI.html</guid>
+      <link>https://www.sixsideddice.com/Blog/AgenticCraftsmanship/AgileCraftsmanshipAndAI.html</link>
+      <title>Agile, Craftsmanship, and AI</title>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <author>lee@sixsideddice.com</author>
       <description>Handing the coding to an agent takes away three things from the engineer: ownership, understanding, and pushback. This article works through what each loss costs a delivery team, why the workflow frameworks, skill collections, vibe coding tools and software factories built so far do not close the gaps, and what a practice that does would have to look like.</description>
